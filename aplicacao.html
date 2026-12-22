@@ -1,0 +1,1078 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notorium · Troque de agência e comece 2027 com o plano pronto</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Para empresas que já investem em marketing e querem trocar de agência. Responda algumas perguntas e escolha o horário da sua reunião com a Notorium.">
+<meta property="og:title" content="Vai começar 2027 com a mesma agência? · Notorium">
+<meta property="og:description" content="Responda algumas perguntas e escolha o horário da sua reunião.">
+<meta property="og:image" content="img/cases/hero-team-wide.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<!-- ====================== CONFIGURAÇÃO ====================== -->
+<script>
+  window.LP_CONFIG = {
+    // Número que recebe os leads (DDI + DDD + número, só dígitos).
+    whatsapp: "5527928346659",
+    // URL que grava o lead (Make, Zapier, n8n, CRM). Sem ela, o lead só chega pelo WhatsApp.
+    webhookUrl: "https://oezfrdomahvcsaxrvtvh.supabase.co/functions/v1/webhook-leads",
+    // Mesmo Pixel do site agencianotorium.com.br
+    metaPixelId: "977521154919103",
+    instagram: "agencia.notorium"
+  };
+  // Fora do endereço oficial (prévia, teste), nada vai para o CRM nem para o Pixel.
+  if (location.hostname !== "lp.agencianotorium.com.br") {
+    window.LP_CONFIG.webhookUrl = "";
+    window.LP_CONFIG.metaPixelId = "";
+  }
+</script>
+
+<script>
+  (function () {
+    var id = window.LP_CONFIG.metaPixelId;
+    if (!id) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', id);
+    fbq('track', 'PageView');
+  })();
+</script>
+
+<style>
+  :root {
+    --bg: #050806;
+    --card: #0c110d;
+    --card-2: #111812;
+    --fg: #f1f7f2;
+    --muted: #9aa69c;
+    --line: rgba(255,255,255,.09);
+    --neon: #54ff46;
+    --neon-2: #00d89d;
+    --neon-ink: #020703;
+    --grad: linear-gradient(135deg, #54ff46, #00d89d);
+    --radius: 20px;
+    --max: 1120px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 400 16px/1.6 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased;
+  }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: "Space Grotesk", sans-serif; letter-spacing: -0.03em; line-height: 1.04; margin: 0; }
+  h2 { font-size: clamp(30px, 5.4vw, 52px); font-weight: 700; }
+  .neon { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .label { font: 500 13px "JetBrains Mono", monospace; color: var(--neon); letter-spacing: .02em; }
+  section { padding: 72px 0; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    background: var(--neon); color: var(--neon-ink); text-decoration: none;
+    font: 700 16px/1 "Space Grotesk", sans-serif; letter-spacing: -.01em;
+    padding: 18px 28px; border-radius: 999px; border: 0; cursor: pointer;
+    box-shadow: 0 10px 40px -10px rgba(84,255,70,.6);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 15px 50px -10px rgba(84,255,70,.85); }
+  .btn svg { width: 18px; height: 18px; }
+
+  /* ---------- HERO ---------- */
+  .hero { position: relative; overflow: hidden; padding: 20px 0 120px; }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; z-index: -2;
+    background: url("img/cases/hero-team-wide.jpg") center/cover no-repeat;
+    opacity: .8;
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background:
+      linear-gradient(180deg, rgba(5,8,6,.55) 0%, rgba(5,8,6,.35) 25%, rgba(5,8,6,.55) 75%, var(--bg) 100%),
+      rgba(5,8,6,.55);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; }
+  .nav img { height: 26px; width: auto; }
+  .nav .label { color: var(--muted); }
+  .hero-inner { margin-top: 72px; max-width: 760px; }
+  .hero h1 { font-size: clamp(42px, 9vw, 84px); font-weight: 700; margin-top: 18px; }
+  .hero h1, .hero .lead { text-shadow: 0 2px 24px rgba(0,0,0,.55); }
+  @media (min-width: 900px) {
+    .hero::after { background:
+      linear-gradient(90deg, rgba(5,8,6,.85) 0%, rgba(5,8,6,.55) 45%, rgba(5,8,6,.12) 100%),
+      linear-gradient(180deg, rgba(5,8,6,.4) 0%, transparent 25%, transparent 70%, var(--bg) 100%); }
+  }
+  .hero .lead { font-size: 18px; color: #c9d3cb; max-width: 36em; margin: 24px 0 32px; }
+  .hero .lead b { color: var(--fg); font-weight: 600; }
+  .hero .note { font-size: 13px; color: var(--muted); margin-top: 14px; }
+
+  /* ---------- MARQUEE (igual ao site) ---------- */
+  .logos { position: relative; margin-top: -72px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; }
+  .logos::before, .logos::after {
+    content: ""; position: absolute; top: 0; bottom: 0; width: 80px; z-index: 2; pointer-events: none;
+  }
+  .logos::before { left: 0; background: linear-gradient(90deg, var(--bg), transparent); }
+  .logos::after { right: 0; background: linear-gradient(-90deg, var(--bg), transparent); }
+  .marquee { display: flex; gap: 2.5rem; width: max-content; animation: marquee 30s linear infinite; }
+  .marquee .set { display: flex; align-items: center; gap: 2.5rem; flex-shrink: 0; }
+  .marquee img { height: 40px; width: auto; max-width: none; object-fit: contain; opacity: .8; filter: brightness(0) invert(1); user-select: none; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) { .marquee { animation-duration: 120s; } }
+
+  /* ---------- NÚMEROS / KNOW-HOW ---------- */
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-top: 36px; }
+  .stat { background: var(--bg); padding: 26px 20px; }
+  .stat b { display: block; font: 700 clamp(30px, 6vw, 48px)/1 "Space Grotesk", sans-serif; letter-spacing: -.03em; }
+  .stat span { display: block; margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+  .knowhow p { color: #c9d3cb; font-size: 17px; max-width: 40em; margin: 18px 0 0; }
+
+  /* ---------- SERVIÇOS ---------- */
+  .svc-grid { display: grid; gap: 16px; margin-top: 36px; }
+  .svc { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 24px; }
+  .svc.main { background: radial-gradient(ellipse at top left, rgba(84,255,70,.14), transparent 60%), var(--card); border-color: rgba(84,255,70,.35); }
+  .svc h3 { font-size: 26px; font-weight: 700; margin: 10px 0 10px; }
+  .svc p { color: #c9d3cb; margin: 0 0 18px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+  .chips li { font-size: 13px; font-weight: 500; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,.03); }
+  .svc.main .chips li { border-color: rgba(84,255,70,.3); }
+
+  /* ---------- CASES ---------- */
+  .cases { display: grid; grid-auto-flow: column; grid-auto-columns: 78%; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 12px; margin: 36px -20px 0; scrollbar-width: none; }
+  .cases::-webkit-scrollbar { display: none; }
+  .case { scroll-snap-align: start; position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 4/5; border: 1px solid var(--line); background: var(--card); }
+  .case img { width: 100%; height: 100%; object-fit: cover; }
+  .case .cap { position: absolute; inset: auto 0 0 0; padding: 70px 18px 18px; background: linear-gradient(180deg, transparent, rgba(5,8,6,.92) 45%); }
+  .case h3 { font-size: 21px; font-weight: 700; }
+  .case .seg { font: 500 12px "JetBrains Mono", monospace; color: var(--neon); }
+  .case p { margin: 8px 0 0; font-size: 14px; color: #c9d3cb; line-height: 1.45; }
+  .swipe { font-size: 13px; color: var(--muted); margin-top: 6px; }
+
+  /* ---------- FORMULÁRIO ---------- */
+  .form-grid { display: grid; gap: 32px; align-items: start; }
+  .form-intro p { color: #c9d3cb; font-size: 17px; margin: 18px 0 0; }
+  .form-intro ul { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; }
+  .form-intro li { display: flex; gap: 12px; color: #c9d3cb; }
+  .form-intro li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 9px; border-radius: 50%; background: var(--neon); box-shadow: 0 0 12px var(--neon); }
+  .form-card { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 26px 20px; }
+  .field { display: grid; gap: 8px; margin-bottom: 20px; }
+  .field > label, .field > .q { font: 600 15px "Space Grotesk", sans-serif; letter-spacing: -.01em; }
+  input[type=text], input[type=tel] {
+    width: 100%; font: 500 16px "Inter", sans-serif; color: var(--fg);
+    padding: 15px 16px; border-radius: 12px; border: 1px solid #1e231f; background: #080c09;
+  }
+  input::placeholder { color: #5f6b61; }
+  input:focus { outline: none; border-color: var(--neon); }
+  .opts { display: grid; gap: 8px; }
+  .opts.two { grid-template-columns: 1fr 1fr; }
+  .opt { position: relative; }
+  .opt input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; z-index: 1; }
+  .opt span { display: flex; align-items: center; min-height: 48px; height: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid #1e231f; background: #080c09; font-size: 14px; font-weight: 500; line-height: 1.3; transition: all .12s; }
+  .opt input:checked + span { border-color: var(--neon); background: rgba(84,255,70,.1); color: var(--fg); box-shadow: inset 0 0 0 1px var(--neon); }
+  .opt input:focus-visible + span { outline: 2px solid var(--neon); outline-offset: 2px; }
+  .err { display: none; color: #ff6b6b; font-size: 13px; font-weight: 500; }
+  .field.invalid .err { display: block; }
+  .field.invalid input[type=text], .field.invalid input[type=tel] { border-color: #ff6b6b; }
+  .form-card .btn { width: 100%; margin-top: 4px; }
+  .legal { text-align: center; font-size: 12px; color: var(--muted); margin: 14px 0 0; }
+  .thanks { display: none; text-align: center; padding: 16px 4px; }
+  .thanks h3 { font-size: 30px; font-weight: 700; margin-bottom: 12px; }
+  .thanks p { color: #c9d3cb; margin: 0 0 22px; }
+  .form-card.sent form { display: none; }
+  .form-card.sent .thanks { display: block; }
+
+  footer { border-top: 1px solid var(--line); padding: 36px 0 110px; color: var(--muted); font-size: 13px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; justify-content: space-between; }
+  footer img { height: 20px; width: auto; }
+
+  .sticky-cta { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 50; transform: translateY(150%); transition: transform .25s ease; }
+  .sticky-cta.show { transform: none; }
+  .sticky-cta .btn { width: 100%; }
+
+  @media (min-width: 760px) {
+    section { padding: 104px 0; }
+    .hero { padding-bottom: 150px; }
+    .hero-inner { margin-top: 110px; }
+    .logos { margin-top: -96px; }
+    .marquee, .marquee .set { gap: 3.5rem; }
+    .marquee img { height: 56px; }
+    .stats { grid-template-columns: repeat(4, 1fr); }
+    .stat { padding: 34px 28px; }
+    .svc-grid { grid-template-columns: 1.4fr 1fr; }
+    .svc.main { grid-row: span 2; padding: 40px 36px; }
+    .svc.main h3 { font-size: 34px; }
+    .cases { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); grid-auto-columns: auto; overflow: visible; margin: 40px 0 0; padding: 0; }
+    .swipe { display: none; }
+    .form-grid { grid-template-columns: .85fr 1.15fr; gap: 56px; }
+    .form-card { padding: 36px; }
+    footer { padding-bottom: 36px; }
+    .sticky-cta { display: none; }
+  }
+
+  /* equação do hero */
+  .hero h1 { font-size: clamp(28px, 7.4vw, 64px); }
+  .stat b { white-space: nowrap; font-size: clamp(28px, 4.4vw, 46px); }
+  @media (min-width: 1000px) { .eq { flex-wrap: nowrap; } }
+  @media (min-width: 760px) { .hero-inner { max-width: 1080px; } .hero .lead { max-width: 40em; } }
+  .eq { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+  .term { display: inline-block; padding: .08em .38em .12em; border: 1px solid rgba(84,255,70,.4); border-radius: .3em; background: rgba(12,17,13,.7); backdrop-filter: blur(6px); }
+  .op { color: var(--neon); font-weight: 500; }
+  .result { display: block; margin-top: .3em; }
+
+  /* problema */
+  .pain { display: grid; gap: 12px; margin-top: 32px; }
+  .pain p { margin: 0; padding: 22px 22px 22px 56px; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); color: #c9d3cb; font-size: 16px; }
+  .pain p::before { content: "×"; position: absolute; left: 20px; top: 18px; font: 700 22px/1 "Space Grotesk", sans-serif; color: #ff6b6b; }
+  .pain b { color: var(--fg); font-weight: 600; }
+
+  /* equação */
+  .eq-grid { display: grid; gap: 10px; margin-top: 36px; align-items: stretch; }
+  .piece { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 22px; }
+  .piece h3 { font-size: 24px; font-weight: 700; margin: 10px 0 10px; }
+  .piece p { margin: 0; color: #c9d3cb; font-size: 15px; }
+  .plus { text-align: center; font: 700 30px/1 "Space Grotesk", sans-serif; color: var(--neon); }
+  .equals { margin-top: 10px; border-radius: var(--radius); border: 1px solid rgba(84,255,70,.35); background: radial-gradient(ellipse at top left, rgba(84,255,70,.14), transparent 60%), var(--card); padding: 26px 22px; }
+  .equals-head { display: flex; gap: 16px; align-items: center; }
+  .equals-head .sign { font: 700 54px/1 "Space Grotesk", sans-serif; color: var(--neon); }
+  .equals-head h3 { font-size: 22px; font-weight: 700; margin-top: 6px; }
+  .equals .stats { margin-top: 22px; }
+  .equals .stat { background: transparent; }
+  .equals .stats { background: rgba(255,255,255,.07); }
+  .equals .stat { background: #0d140e; }
+  @media (min-width: 760px) {
+    .pain { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .eq-grid { grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 14px; }
+    .piece { height: 100%; padding: 30px 26px; }
+    .equals { margin-top: 16px; padding: 34px; }
+  }
+
+  /* versão B */
+  .two-lines span { display: block; }
+  .two-lines span.hl { display: inline; }
+  .hero h1.two-lines { font-size: clamp(36px, 8.4vw, 78px); }
+  .hl:not(.neon) { color: var(--fg); background: linear-gradient(transparent 62%, rgba(84,255,70,.35) 62%, rgba(84,255,70,.35) 92%, transparent 92%); }
+  .fronts { display: grid; gap: 10px; margin-top: 36px; }
+  .front { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 22px; }
+  .front.hot { border-color: rgba(84,255,70,.35); background: radial-gradient(ellipse at top right, rgba(84,255,70,.12), transparent 60%), var(--card); }
+  .front h3 { font-size: 26px; font-weight: 700; margin: 10px 0 12px; }
+  .front p { color: #c9d3cb; margin: 0 0 18px; font-size: 15px; }
+  .ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .ticks li { display: flex; gap: 10px; font-size: 15px; }
+  .ticks li::before { content: "✓"; color: var(--neon); font-weight: 700; }
+  @media (min-width: 760px) {
+    .pain.two { grid-template-columns: 1fr 1fr; }
+    .fronts { grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; }
+    .front { height: 100%; padding: 36px 32px; }
+    .front h3 { font-size: 30px; }
+  }
+
+  /* blocos claros intercalados */
+  .light { background: #f3f5f1; color: #0b0f0c; }
+  .light .label { color: #128a2c; }
+  .light .neon { background: linear-gradient(135deg, #16a334, #00977a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .light .pain p { background: #fff; border-color: #dfe4dd; color: #3d4740; box-shadow: 0 10px 30px -18px rgba(5,8,6,.25); }
+  .light .pain b { color: #0b0f0c; }
+  .light .pain p::before { color: #e0383e; }
+  .light .case { border-color: #dfe4dd; box-shadow: 0 18px 40px -22px rgba(5,8,6,.45); }
+  .light .swipe { color: #5d675f; }
+  .light .case .cap { color: var(--fg); }
+  .light .case .seg { color: var(--neon); }
+
+  /* ---- duas frentes (v2) ---- */
+  .duo-intro { color: #b9c4bb; font-size: 17px; max-width: 38em; margin: 18px 0 0; }
+  .duo { display: grid; gap: 8px; margin-top: 48px; }
+  .duo-col { position: relative; padding: 8px 0 8px; }
+  .duo-num {
+    display: block; font: 700 96px/.8 "Space Grotesk", sans-serif; letter-spacing: -.05em;
+    color: transparent; -webkit-text-stroke: 1px rgba(84,255,70,.45); margin-bottom: 22px;
+  }
+  .duo-col h3 { font-size: clamp(30px, 4vw, 42px); font-weight: 700; margin: 12px 0 16px; }
+  .duo-col p { color: #b9c4bb; font-size: 16px; max-width: 30em; margin: 0 0 22px; }
+  .tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 0; }
+  .tags li { font-size: 14px; font-weight: 500; color: var(--fg); }
+  .tags li:not(:last-child)::after { content: "/"; color: var(--neon); margin: 0 12px; opacity: .8; }
+  .duo-link { position: relative; height: 72px; display: grid; place-items: center; }
+  .duo-link::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: linear-gradient(90deg, transparent, rgba(84,255,70,.5), transparent); }
+  .duo-link span {
+    position: relative; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--bg); border: 1px solid var(--neon); color: var(--neon);
+    font: 600 26px/1 "Space Grotesk", sans-serif; box-shadow: 0 0 30px -6px rgba(84,255,70,.6);
+  }
+  .result { margin-top: 64px; padding-top: 36px; border-top: 1px solid var(--line); display: grid; gap: 28px; }
+  .result-head p { font: 600 22px/1.25 "Space Grotesk", sans-serif; letter-spacing: -.02em; margin: 10px 0 0; max-width: 14em; }
+  .result-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+  .result-stats b { display: block; font: 700 clamp(34px, 5vw, 54px)/1 "Space Grotesk", sans-serif; letter-spacing: -.04em; white-space: nowrap; }
+  @media (max-width: 899px) { .result-stats > div:last-child { grid-column: 1 / -1; } }
+  .result-stats span { display: block; margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+  @media (min-width: 900px) {
+    .duo { grid-template-columns: 1fr 120px 1fr; gap: 0; margin-top: 64px; }
+    .duo-link { height: auto; }
+    .duo-link::before { left: 50%; right: auto; top: 0; bottom: 0; width: 1px; height: auto; background: linear-gradient(180deg, transparent, rgba(84,255,70,.5), transparent); }
+    .duo-num { font-size: 132px; }
+    .result { grid-template-columns: 260px 1fr; align-items: end; margin-top: 88px; }
+    .result-stats { grid-template-columns: repeat(3, 1fr); gap: 0; }
+    .result-stats > div { padding: 0 24px; border-left: 1px solid var(--line); }
+  }
+
+  /* ---- slider de trabalhos ---- */
+  .works-sec { padding-top: 0; overflow: hidden; }
+  .works { position: relative; margin-top: 40px; }
+  .works::before, .works::after { content: ""; position: absolute; top: 0; bottom: 0; width: 60px; z-index: 2; pointer-events: none; }
+  .works::before { left: 0; background: linear-gradient(90deg, var(--bg), transparent); }
+  .works::after { right: 0; background: linear-gradient(-90deg, var(--bg), transparent); }
+  .works-track { gap: 1.25rem; animation-duration: 60s; }
+  .works-track .set { gap: 1.25rem; }
+  .works figure { margin: 0; width: 240px; aspect-ratio: 4/5; flex-shrink: 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); }
+  .works figure img { width: 100%; height: 100%; object-fit: cover; filter: none; opacity: 1; }
+  .works:hover .works-track { animation-play-state: paused; }
+  @media (min-width: 760px) {
+    .works::before, .works::after { width: 160px; }
+    .works figure { width: 340px; }
+    .works-track, .works-track .set { gap: 1.5rem; }
+  }
+
+  /* ---- formulário compacto ---- */
+  .form-card .field { margin-bottom: 18px; }
+  .form-card .opts, .form-card .opts.two { display: flex; flex-wrap: wrap; gap: 8px; grid-template-columns: none; }
+  .form-card .opt span {
+    min-height: 0; height: auto; padding: 9px 15px; border-radius: 999px; font-size: 14px; line-height: 1.2;
+  }
+  .form-card .opt input:checked + span { background: var(--neon); color: var(--neon-ink); border-color: var(--neon); box-shadow: none; font-weight: 600; }
+  .form-card .opt:hover span { border-color: #3a463c; }
+  .row2 { display: grid; gap: 0 12px; }
+  @media (min-width: 560px) { .row2 { grid-template-columns: 1fr 1fr; } }
+
+  /* ---- selects ---- */
+  .select { position: relative; }
+  .select::after {
+    content: ""; position: absolute; right: 18px; top: 50%; width: 7px; height: 7px; margin-top: -6px;
+    border-right: 2px solid var(--neon); border-bottom: 2px solid var(--neon); transform: rotate(45deg); pointer-events: none;
+  }
+  .select select {
+    width: 100%; appearance: none; -webkit-appearance: none; cursor: pointer;
+    font: 500 16px "Inter", sans-serif; color: var(--fg);
+    padding: 15px 40px 15px 16px; border-radius: 12px; border: 1px solid #1e231f; background: #080c09;
+  }
+  .select select.empty { color: #5f6b61; }
+  .select select:focus { outline: none; border-color: var(--neon); }
+  .select option { color: #0b0f0c; background: #fff; }
+  .field.invalid .select select { border-color: #ff6b6b; }
+  .form-card .field { margin-bottom: 16px; }
+
+  /* logos com peso visual equilibrado */
+  .logos .marquee img { height: calc(var(--h, 40px) * .78); }
+  @media (min-width: 760px) { .logos .marquee img { height: var(--h, 48px); } }
+  .logos .marquee, .logos .marquee .set { gap: 3rem; }
+  @media (min-width: 760px) { .logos .marquee, .logos .marquee .set { gap: 4.5rem; } }
+
+  /* ---- quem lidera ---- */
+  .founder { display: grid; gap: 36px; align-items: center; }
+  .founder-photo { position: relative; margin: 0; border-radius: 24px; overflow: hidden; border: 1px solid rgba(84,255,70,.35); aspect-ratio: 4/5; max-width: 440px; box-shadow: 0 30px 80px -30px rgba(84,255,70,.25); }
+  .founder-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .founder-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 22px 20px; background: linear-gradient(180deg, transparent, rgba(5,8,6,.9)); }
+  .founder-photo b { display: block; font: 700 20px "Space Grotesk", sans-serif; letter-spacing: -.02em; }
+  .founder-photo span { font: 500 12px "JetBrains Mono", monospace; color: var(--neon); }
+  .founder-text p { color: #c9d3cb; font-size: 17px; margin: 18px 0 0; max-width: 34em; }
+  .founder-text .founder-promise { color: var(--fg); font-weight: 600; padding-left: 16px; border-left: 2px solid var(--neon); }
+  @media (min-width: 900px) { .founder { grid-template-columns: 420px 1fr; gap: 72px; } }
+
+  /* ---- formulário em bloco claro ---- */
+  .light .form-intro p, .light .form-intro li { color: #3d4740; }
+  .light .form-intro li::before { box-shadow: none; background: #16a334; }
+  .light .form-card { color: var(--fg); box-shadow: 0 30px 70px -30px rgba(5,8,6,.55); }
+  .light .form-card .neon { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+
+  /* ---- segmentos ---- */
+  .segs { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: -8px 0 30px; }
+  .segs ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+  .segs li { font: 600 14px "Space Grotesk", sans-serif; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(84,255,70,.45); background: rgba(5,8,6,.55); backdrop-filter: blur(6px); }
+  .spec { margin-bottom: 88px; }
+  .spec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 32px; }
+  .spec-grid article { background: #fff; border: 1px solid #dfe4dd; border-radius: 18px; padding: 22px 18px; box-shadow: 0 10px 30px -18px rgba(5,8,6,.25); }
+  .spec-n { font: 500 12px "JetBrains Mono", monospace; color: #128a2c; }
+  .spec-grid h3 { font-size: 22px; font-weight: 700; margin: 8px 0 8px; color: #0b0f0c; }
+  .spec-grid p { margin: 0; font-size: 13px; color: #5d675f; line-height: 1.45; }
+  @media (min-width: 900px) { .spec-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; } .spec-grid article { padding: 28px 24px; } .spec-grid h3 { font-size: 26px; } }
+
+  /* ---- KPIs (resultado) ---- */
+  .kpi-wrap { margin-top: 72px; }
+  .kpi-head h3 { font-size: clamp(26px, 3.4vw, 36px); font-weight: 700; margin-top: 12px; }
+  .kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+  .kpi {
+    position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 10px;
+    padding: 22px 20px; border-radius: 20px; background: var(--card);
+    border: 1px solid rgba(255,255,255,.07);
+    transition: border-color .3s ease, transform .3s ease;
+  }
+  .kpi:hover { border-color: rgba(84,255,70,.3); transform: translateY(-2px); }
+  .kpi-label { font: 500 11px/1.3 "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  .kpi-num {
+    font: 700 clamp(38px, 9vw, 56px)/.95 "Space Grotesk", sans-serif; letter-spacing: -.045em;
+    font-variant-numeric: tabular-nums; color: var(--fg); white-space: nowrap;
+  }
+  .kpi-sub { font-size: 13px; line-height: 1.4; color: var(--muted); margin-top: auto; }
+  .kpi-main {
+    grid-column: 1 / -1; padding: 26px 22px 0;
+    background:
+      radial-gradient(120% 90% at 100% 100%, rgba(84,255,70,.16), transparent 55%),
+      linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 100% 28px,
+      var(--card);
+    border-color: rgba(84,255,70,.28);
+  }
+  .kpi-main { container-type: inline-size; }
+  .kpi-main .kpi-num { font-size: clamp(48px, 21cqi, 120px); background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .06em; }
+  .kpi-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .kpi-tag { display: inline-flex; align-items: center; gap: 7px; font: 500 11px "JetBrains Mono", monospace; color: var(--neon); padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(84,255,70,.35); background: rgba(84,255,70,.06); }
+  .kpi-tag i { width: 6px; height: 6px; border-radius: 50%; background: var(--neon); box-shadow: 0 0 0 0 rgba(84,255,70,.6); animation: kpiPulse 2s infinite; }
+  @keyframes kpiPulse { 0% { box-shadow: 0 0 0 0 rgba(84,255,70,.55); } 70% { box-shadow: 0 0 0 8px rgba(84,255,70,0); } 100% { box-shadow: 0 0 0 0 rgba(84,255,70,0); } }
+  .kpi-spark { display: block; width: calc(100% + 44px); height: 90px; margin: 6px -22px 0; }
+  .spark-line { stroke-dasharray: 1; stroke-dashoffset: 0; }
+  .js .kpi-main:not(.in) .spark-line { stroke-dashoffset: 1; }
+  .js .kpi-main:not(.in) .spark-area { opacity: 0; }
+  .spark-line { transition: stroke-dashoffset 1.8s cubic-bezier(.22,1,.36,1); }
+  .spark-area { transition: opacity 1.2s ease .6s; }
+  @media (min-width: 900px) {
+    .kpi-wrap { margin-top: 96px; display: grid; grid-template-columns: 280px 1fr; gap: 48px; align-items: start; }
+    .kpi-head { position: sticky; top: 32px; }
+    .kpis { margin-top: 0; grid-template-columns: 1.35fr 1fr; grid-template-rows: 1fr 1fr; gap: 16px; }
+    .kpi { padding: 26px 26px; }
+    .kpi-main { grid-column: 1; grid-row: 1 / 3; padding: 30px 30px 0; justify-content: flex-start; }
+    .kpi-main .kpi-num { margin-top: auto; }
+    .kpi-spark { width: calc(100% + 60px); margin: 10px -30px 0; height: 120px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .kpi-tag i { animation: none; } .spark-line, .spark-area { transition: none; }
+  }
+
+  /* ---- aplicação em conversa ---- */
+  [hidden] { display: none !important; }
+  .hero h1 { max-width: 12em; }
+  .passos { margin-top: 40px; }
+  .form-card.chat { padding: 0 0 16px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .chat-top { display: flex; align-items: center; gap: 12px; padding: 16px 20px; }
+  .chat-av { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--grad); color: var(--neon-ink); font: 700 22px/1 "Space Grotesk", sans-serif; padding-bottom: 3px; }
+  .chat-top b { display: block; font: 700 16px/1.2 "Space Grotesk", sans-serif; }
+  .chat-top div span { display: block; line-height: 1.4; font-size: 13px; color: var(--muted); }
+  .voltar { margin-left: auto; background: none; border: 0; color: var(--muted); font: 500 13px "Inter", sans-serif; min-height: 44px; padding: 0 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+  .voltar:hover { color: var(--fg); }
+  .prog { height: 3px; background: #1e231f; }
+  .prog i { display: block; height: 100%; width: 0; background: var(--grad); transition: width .3s ease; }
+  .chat-log { scrollbar-width: thin; scrollbar-color: #2f3a31 transparent; height: 340px; overflow-y: auto; overscroll-behavior: contain; padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+  .chat-log > :first-child { margin-top: auto; }
+  .msg { max-width: 85%; padding: 11px 15px; border-radius: 18px; font-size: 16px; line-height: 1.45; overflow-wrap: anywhere; }
+  .msg.n { align-self: flex-start; background: #1a211b; border-bottom-left-radius: 5px; }
+  .msg.eu { align-self: flex-end; background: var(--neon); color: var(--neon-ink); font-weight: 500; border-bottom-right-radius: 5px; margin: 4px 0; }
+  .digita { display: flex; gap: 5px; padding: 16px; }
+  .digita i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); animation: digita 1s infinite; }
+  .digita i:nth-child(2) { animation-delay: .15s; } .digita i:nth-child(3) { animation-delay: .3s; }
+  @keyframes digita { 0%, 60%, 100% { opacity: .3; } 30% { opacity: 1; } }
+  .chat-pe { min-height: 132px; padding: 14px 20px 0; border-top: 1px solid var(--line); }
+  .rapidas, .dias { outline: none; }
+  .rapidas { display: flex; flex-wrap: wrap; gap: 8px; }
+  .rapidas button { min-height: 46px; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(84,255,70,.45); background: transparent; color: var(--fg); font: 500 15px "Inter", sans-serif; cursor: pointer; }
+  .rapidas button:hover { background: rgba(84,255,70,.12); }
+  .escreve { display: flex; gap: 8px; }
+  .escreve input { flex: 1; min-width: 0; font: 500 16px "Inter", sans-serif; color: var(--fg); padding: 14px 18px; border-radius: 999px; border: 1px solid #2a322b; background: #080c09; }
+  .escreve input::placeholder { color: #7d897f; }
+  .escreve input:focus { outline: none; border-color: var(--neon); }
+  .escreve button { flex: 0 0 50px; height: 50px; border: 0; border-radius: 50%; background: var(--neon); color: var(--neon-ink); display: grid; place-items: center; cursor: pointer; }
+  .escreve svg { width: 20px; height: 20px; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+  .dias { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; }
+  .horas { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 8px; margin-top: 6px; }
+  .dias button, .horas button { flex: 0 0 auto; min-height: 46px; border-radius: 12px; border: 1px solid #2a322b; background: #080c09; color: var(--fg); font: 600 15px "Space Grotesk", sans-serif; cursor: pointer; }
+  .dias button { padding: 8px 14px; line-height: 1.25; }
+  .dias small { display: block; font: 500 11px "JetBrains Mono", monospace; opacity: .75; }
+  .dias button:hover, .horas button:hover { border-color: var(--neon); }
+  .dias [aria-pressed=true] { background: var(--neon); border-color: var(--neon); color: var(--neon-ink); }
+  .chat button:focus-visible, .chat-log:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+  .chat-log:focus-visible { outline-offset: -2px; }
+  .aviso { color: #ff9a9a; font-size: 14px; margin: 10px 4px 0; }
+  .aviso:empty { display: none; }
+  .form-card.chat .chat-pe .btn { width: 100%; }
+  .chat .legal { padding: 0 20px; }
+  @media (prefers-reduced-motion: reduce) { .digita i { animation: none; } }
+</style>
+</head>
+<body>
+
+<!-- ======================= HERO ======================= -->
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav">
+      <img src="img/logo-notorium.webp" alt="Notorium">
+      <span class="label">Vitória · ES</span>
+    </nav>
+
+    <div class="hero-inner">
+      <span class="label">/ Agência de performance · Vitória, ES</span>
+      <h1>Vai começar 2027 com a <span class="hl neon">mesma agência?</span></h1>
+      <p class="lead">Se a sua empresa já investe em marketing e o resultado não acompanha, a virada do ano é a hora de trocar. Responda algumas perguntas e escolha o horário da sua reunião.</p>
+      <div class="segs">
+        <span class="label">Especializados em</span>
+        <ul><li>Restaurantes</li><li>Saúde</li><li>Varejo</li><li>Construção civil</li></ul>
+      </div>
+      <a class="btn" href="#aplicacao">Quero agendar minha reunião
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+      </a>
+      <p class="note"><b>Aplicações até 7 de janeiro.</b> Quem fecha até lá entra no planejamento de fevereiro.</p>
+    </div>
+  </div>
+</header>
+
+<!-- ================ LOGOS EM LOOP ================ -->
+<div class="logos" aria-label="Empresas atendidas pela Notorium">
+  <div class="marquee" id="marquee">
+    <div class="set">
+      <img src="img/logos/via-forte.webp" alt="Via Forte Construtora" style="--h:36px">
+      <img src="img/logos/vix-food-park.webp" alt="Vix Food Park" style="--h:52px">
+      <img src="img/logos/sorridents.webp" alt="Sorridents" style="--h:28px">
+      <img src="img/logos/proton.webp" alt="Proton" style="--h:44px">
+      <img src="img/logos/o2.webp" alt="O2 Farmácia & Manipulação" style="--h:46px">
+      <img src="img/logos/mcg.webp" alt="MCG Engenharia" style="--h:52px">
+      <img src="img/logos/ilha-do-caranguejo.webp" alt="Ilha do Caranguejo" style="--h:41px">
+      <img src="img/logos/green-station.webp" alt="Green Station" style="--h:46px">
+      <img src="img/logos/giolaser.webp" alt="GiOlaser" style="--h:24px">
+      <img src="img/logos/mundial-maquinas.webp" alt="Mundial Máquinas" style="--h:39px">
+      <img src="img/logos/abreu-judice.webp" alt="Abreu Júdice Advogados" style="--h:42px">
+      <img src="img/logos/farofa.webp" alt="Farofa Churrascaria" style="--h:27px">
+      <img src="img/logos/rancho-beliskao.webp" alt="Rancho Beliskão" style="--h:52px">
+      <img src="img/logos/fortway.webp" alt="Fortway" style="--h:24px">
+    </div>
+    <!-- a segunda cópia é gerada pelo script, para o loop não ter emenda -->
+  </div>
+</div>
+
+<main>
+
+<!-- ===================== O PROBLEMA ===================== -->
+<section class="light">
+  <div class="wrap">
+    <span class="label">/ O problema</span>
+    <h2 style="margin-top:14px">Você já paga por marketing. <span class="neon">E o que voltou?</span></h2>
+    <div class="pain two">
+      <p><b>O post sai em cima da hora.</b> Sem calendário e sem estratégia, o perfil até fica bonito, mas ninguém sabe dizer quanto aquilo vendeu.</p>
+      <p><b>O relatório chega e não responde nada.</b> Tem alcance, tem curtida, e falta o que importa: quanto custou cada cliente e quanto ele trouxe.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AS DUAS FRENTES ===================== -->
+<section class="duo-sec">
+  <div class="wrap">
+    <span class="label">/ Dois times, uma agência</span>
+    <h2 style="margin-top:14px">Dois times especialistas.<br><span class="neon">Uma agência só.</span></h2>
+    <p class="duo-intro">Cada frente tem o seu próprio time, com gente dedicada só àquela especialidade. Os dois trabalham dentro da mesma empresa, trocam dados toda semana e respondem pelo mesmo resultado: o seu faturamento.</p>
+
+    <div class="duo">
+      <article class="duo-col">
+        <span class="duo-num" aria-hidden="true">01</span>
+        <span class="label">Time de Conteúdo · estrategistas de conteúdo</span>
+        <h3>Mais estratégia<br>no conteúdo.</h3>
+        <p>Cada post e cada vídeo têm um papel no caminho até a venda. A gente planeja, roteiriza, grava e edita pensando em quem vai comprar, e não só em quem vai curtir.</p>
+        <ul class="tags"><li>Social media</li><li>Roteiro, captação e edição</li><li>Posicionamento</li></ul>
+      </article>
+
+      <div class="duo-link" aria-hidden="true"><span>+</span></div>
+
+      <article class="duo-col">
+        <span class="duo-num" aria-hidden="true">02</span>
+        <span class="label">Time de Performance · gestores de tráfego</span>
+        <h3>Mais resultado<br>no tráfego.</h3>
+        <p>O anúncio usa o conteúdo que já funciona no orgânico e chega em quem decide a compra. O relatório mostra custo por cliente, vendas e retorno sobre o investimento.</p>
+        <ul class="tags"><li>Meta Ads</li><li>Google Ads</li><li>Captação de leads</li><li>CAC e dashboards</li></ul>
+      </article>
+    </div>
+
+    <div class="kpi-wrap">
+      <header class="kpi-head">
+        <span class="label">= Resultado até o momento em 2026</span>
+        <h3>Know-how de <span class="neon">muito resultado.</span></h3>
+      </header>
+
+      <div class="kpis">
+        <article class="kpi kpi-main">
+          <div class="kpi-top">
+            <span class="kpi-label">Receita gerada para clientes</span>
+            <span class="kpi-tag"><i></i>2026</span>
+          </div>
+          <b class="kpi-num" data-to="10" data-prefix="+R$&nbsp;" data-suffix="&nbsp;mi">+R$&nbsp;10&nbsp;mi</b>
+          <svg class="kpi-spark" viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#54ff46" stop-opacity=".28"/>
+                <stop offset="1" stop-color="#54ff46" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path class="spark-area" d="M0 82 C40 80 60 74 95 70 S150 62 185 55 S240 50 270 38 S330 22 360 14 L400 6 L400 90 L0 90 Z" fill="url(#sparkFill)"/>
+            <path class="spark-line" d="M0 82 C40 80 60 74 95 70 S150 62 185 55 S240 50 270 38 S330 22 360 14 L400 6" fill="none" stroke="#54ff46" stroke-width="2.5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+          </svg>
+        </article>
+
+        <article class="kpi">
+          <span class="kpi-label">Empresas atendidas</span>
+          <b class="kpi-num" data-to="100" data-prefix="+">+100</b>
+          <span class="kpi-sub">Em restaurantes, saúde, varejo e construção</span>
+        </article>
+
+        <article class="kpi">
+          <span class="kpi-label">Pessoas impactadas</span>
+          <b class="kpi-num" data-to="3" data-prefix="+" data-suffix="&nbsp;mi">+3&nbsp;mi</b>
+          <span class="kpi-sub">por mês, com anúncios e conteúdos</span>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================== COMO FUNCIONA A TROCA ================== -->
+<section class="light">
+  <div class="wrap">
+    <span class="label">/ Como funciona a troca</span>
+    <h2 style="margin-top:14px">Fechou até 7 de janeiro, <span class="neon">fevereiro sai planejado.</span></h2>
+    <div class="spec-grid passos">
+      <article><span class="spec-n">Agora</span><h3>Aplicação</h3><p>Você responde algumas perguntas e escolhe o horário da reunião.</p></article>
+      <article><span class="spec-n">Na reunião</span><h3>Conversa</h3><p>A gente entende o que travou com a agência atual e mostra como trabalharia a sua conta.</p></article>
+      <article><span class="spec-n">Até 7/1</span><h3>Alinhamento</h3><p>Definimos objetivos, ofertas e prioridades do seu negócio.</p></article>
+      <article><span class="spec-n">Até 28/1</span><h3>Mês pronto</h3><p>O conteúdo de fevereiro fica aprovado e agendado antes de o mês virar.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================== SLIDER DE TRABALHOS ================== -->
+<section class="works-sec">
+  <div class="wrap">
+    <span class="label">/ Posicionamento forte</span>
+    <h2 style="margin-top:14px">Para a sua marca gerar <span class="neon">resultado.</span></h2>
+  </div>
+  <div class="works" aria-label="Trabalhos da Notorium para clientes">
+    <div class="marquee works-track">
+      <div class="set">
+        <figure><img src="img/trabalhos/work-1.webp" alt="Trabalho Notorium 1" loading="lazy"></figure>
+        <figure><img src="img/trabalhos/work-2.webp" alt="Trabalho Notorium 2" loading="lazy"></figure>
+        <figure><img src="img/trabalhos/work-3.webp" alt="Trabalho Notorium 3" loading="lazy"></figure>
+        <figure><img src="img/trabalhos/work-4.webp" alt="Trabalho Notorium 4" loading="lazy"></figure>
+        <figure><img src="img/trabalhos/work-5.webp" alt="Trabalho Notorium 5" loading="lazy"></figure>
+        <figure><img src="img/trabalhos/work-6.webp" alt="Trabalho Notorium 6" loading="lazy"></figure>
+        <figure><img src="img/trabalhos/work-7.webp" alt="Trabalho Notorium 7" loading="lazy"></figure>
+        <figure><img src="img/trabalhos/work-9.webp" alt="Trabalho Notorium 8" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CASES ======================= -->
+<section class="light">
+  <div class="wrap">
+    <span class="label">/ Cases</span>
+    <h2 style="margin-top:14px">Marcas que confiaram na <span class="neon">nossa execução.</span></h2>
+    <div class="cases">
+      <article class="case">
+        <img src="img/cases/ilha-caranguejo.jpg" alt="Ilha do Caranguejo" loading="lazy">
+        <div class="cap"><span class="seg">Restaurante</span><h3>Ilha do Caranguejo</h3><p>Campanhas de performance em tráfego para o restaurante mais capixaba e mais animado do planeta.</p></div>
+      </article>
+      <article class="case">
+        <img src="img/cases/sorridents.jpg" alt="Sorridents" loading="lazy">
+        <div class="cap"><span class="seg">Odontologia · franquia</span><h3>Sorridents</h3><p>Captação de leads, performance e social media para praticamente todas as unidades do Espírito Santo.</p></div>
+      </article>
+      <article class="case">
+        <img src="img/cases/giolaser.jpg" alt="GiOlaser" loading="lazy">
+        <div class="cap"><span class="seg">Estética · franquia</span><h3>GiOlaser</h3><p>Captação de leads, performance e social media com foco em agenda, recorrência e vendas.</p></div>
+      </article>
+      <article class="case">
+        <img src="img/cases/conferencia-ouca.jpg" alt="Conferência Ouça" loading="lazy">
+        <div class="cap"><span class="seg">Evento nacional</span><h3>Conferência Ouça</h3><p>Mais de 100 mil pessoas impactadas em todos os estados do Brasil. Tráfego, social media e supervisão comercial.</p></div>
+      </article>
+    </div>
+    <p class="swipe">Arraste para o lado →</p>
+  </div>
+</section>
+
+<!-- ===================== QUEM LIDERA ===================== -->
+<section class="founder-sec">
+  <div class="wrap founder">
+    <figure class="founder-photo">
+      <img src="img/renan-domingues.jpg" alt="Renan Domingues, da Notorium">
+      <figcaption><b>Renan Domingues</b><span>Fundador da Notorium</span></figcaption>
+    </figure>
+    <div class="founder-text">
+      <span class="label">/ Quem lidera</span>
+      <h2 style="margin-top:14px">Por trás dos dois times, <span class="neon">oito anos desenhando crescimento.</span></h2>
+      <p>Fundador da Notorium, Renan Domingues trabalha há oito anos com marcas capixabas e nacionais: grandes redes de restaurantes, grupos da construção civil do Espírito Santo e redes de odontologia e beleza entre as maiores da América Latina.</p>
+      <p>Formou-se com nomes de referência do marketing digital brasileiro, como Pedro Sobral e Ícaro de Carvalho, fundador d'O Novo Mercado, e faz parte do mastermind da Craft, com Vinhas.</p>
+      <!-- [CONFIRMAR] Se for verdade para todos os clientes, trocar por: "revisa cada campanha antes de ir ao ar". -->
+      <p class="founder-promise">É ele quem acompanha de perto a estratégia de cada cliente da Notorium.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FORMULÁRIO ==================== -->
+<section id="aplicacao" class="light">
+  <div class="wrap form-grid">
+    <div class="form-intro">
+      <span class="label">/ Aplicação</span>
+      <h2 style="margin-top:14px">Conte onde você está. <span class="neon">Escolha seu horário.</span></h2>
+      <p>As respostas chegam ao vendedor antes da reunião, para a conversa já começar pelo seu caso.</p>
+      <ul>
+        <li>Uma conversa rápida, uma pergunta por vez.</li>
+        <li>Reunião online de 45 minutos, no horário que você escolher.</li>
+        <li>O convite chega no seu e-mail.</li>
+      </ul>
+    </div>
+
+    <div class="form-card chat" id="formCard">
+      <header class="chat-top">
+        <span class="chat-av" aria-hidden="true">n</span>
+        <div><b>Notorium</b><span>Atendimento automático</span></div>
+        <button class="voltar" id="voltar" type="button" hidden aria-label="Corrigir a última resposta">Corrigir</button>
+      </header>
+      <div class="prog" id="prog"><i></i></div>
+      <div class="chat-log" id="log" role="log" aria-live="polite" tabindex="0" aria-label="Conversa"></div>
+      <div class="chat-pe" id="pe"></div>
+      <p class="legal">Seus dados ficam só com a Notorium. <a href="politica-de-privacidade.html">Política de privacidade</a>.</p>
+      <noscript><p>Para agendar, chame a gente no <a href="https://wa.me/5527928346659">WhatsApp</a>.</p></noscript>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-notorium.webp" alt="Notorium">
+    <span>Edifício Omni Office · R. Gelu Vervloet dos Santos, 500 · Jardim Camburi, Vitória/ES</span>
+    <a href="politica-de-privacidade.html">Política de privacidade</a>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="sticky"><a class="btn" href="#aplicacao">Quero agendar minha reunião</a></div>
+
+<script>
+(function () {
+  var C = window.LP_CONFIG;
+
+  // Loop dos logos: duplica o conjunto para a animação de -50% fechar sem emenda.
+  document.querySelectorAll('.marquee').forEach(function (mq) {
+    var copy = mq.querySelector('.set').cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.querySelectorAll('img').forEach(function (i) { i.alt = ''; });
+    mq.appendChild(copy);
+  });
+
+  // Barra fixa no celular: aparece depois do hero e some perto do formulário.
+  var sticky = document.getElementById('sticky');
+  var hero = document.querySelector('.hero');
+  var formSec = document.getElementById('aplicacao');
+  window.addEventListener('scroll', function () {
+    var pastHero = hero.getBoundingClientRect().bottom < 0;
+    var r = formSec.getBoundingClientRect();
+    var nearForm = r.top < window.innerHeight && r.bottom > 0;
+    sticky.classList.toggle('show', pastHero && !nearForm);
+  }, { passive: true });
+
+  // UTMs e fbclid, para saber de qual anúncio veio o lead.
+  var qs = new URLSearchParams(location.search), tracking = {};
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function (k) {
+    if (qs.get(k)) tracking[k] = qs.get(k);
+  });
+
+  // Máscara de telefone.
+  // Normaliza o número: tira +55 e o 0 do DDD (autopreenchimento do celular
+  // costuma colar "+55 27 9...") antes de limitar a 11 dígitos. Sem isso, o
+  // +55 entrava como DDD e os 2 últimos dígitos eram cortados.
+  function digitosTel(v) {
+    var d = String(v).replace(/\D/g, '');
+    if (d.length > 11 && d.indexOf('55') === 0) d = d.slice(2);
+    if (d.charAt(0) === '0') d = d.slice(1);
+    return d.slice(0, 11);
+  }
+  function telValido(v) {
+    var d = digitosTel(v);
+    if (!/^[1-9][1-9]/.test(d)) return false;
+    return d.length === 11 ? d.charAt(2) === '9' : d.length === 10;
+  }
+  function mascaraTel(tel) {
+    var d = digitosTel(tel.value);
+    if (d.length > 10) tel.value = '(' + d.slice(0,2) + ') ' + d.slice(2,7) + '-' + d.slice(7);
+    else if (d.length > 6) tel.value = '(' + d.slice(0,2) + ') ' + d.slice(2,6) + '-' + d.slice(6);
+    else if (d.length > 2) tel.value = '(' + d.slice(0,2) + ') ' + d.slice(2);
+    else tel.value = d;
+  }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var log = $('log'), pe = $('pe');
+  var lead = { site: '' }, atual = 0, marcas = [], medido = 0, enviado = false, comecou = false;
+  var espera = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 650;
+
+  function px(tipo, nome, dados, id) { if (window.fbq) fbq(tipo, nome, dados || {}, id ? { eventID: id } : undefined); }
+  function primeiroNome() { return lead.nome.split(/\s+/)[0]; }
+
+  // Roteiro da conversa. "op" vira botão: [valor que vai para o CRM, texto que a pessoa lê].
+  var ROTEIRO = [
+    { k: 'nome', diz: ['Oi! Vou te fazer algumas perguntas para entender o seu momento e já marcar a reunião.', 'Como você se chama?'],
+      campo: { placeholder: 'Seu nome', autocomplete: 'name', maxLength: 80 }, erro: 'Escreva seu nome para a gente continuar.' },
+    { k: 'situacao', diz: function () { return ['Prazer, ' + primeiroNome() + '! Quem cuida do seu marketing hoje?']; },
+      op: [['Agência', 'Uma agência'], ['Freelancer', 'Um freelancer'], ['Equipe interna', 'Equipe interna'], ['Ninguém', 'Ninguém no momento']] },
+    { k: 'motivo', diz: function () { return [lead.situacao === 'Ninguém' ? 'E o que mais te incomoda no seu marketing?' : 'Entendi. E o que mais te faz querer mudar?']; },
+      op: [['Não vê resultado', 'Não vejo resultado'], ['Falta de estratégia', 'Falta estratégia'], ['Atrasos e atendimento', 'Atrasos e atendimento ruim'], ['Não sabe o que voltou', 'Não sei o que voltou do que investi']] },
+    { k: 'investimento', diz: ['Certo. Quanto você investe em anúncios por mês?'],
+      op: [['Não investe', 'Ainda não invisto'], ['Até R$ 3 mil', 'Até R$ 3 mil'], ['R$ 3 a 10 mil', 'R$ 3 a 10 mil'], ['Mais de R$ 10 mil', 'Mais de R$ 10 mil']] },
+    { k: 'faturamento', diz: ['E o faturamento mensal da empresa, mais ou menos?'],
+      op: [['Até R$ 80 mil', 'Até R$ 80 mil'], ['R$ 80 a 200 mil', 'R$ 80 a 200 mil'], ['R$ 200 a 500 mil', 'R$ 200 a 500 mil'], ['R$ 500 mil a 1 milhão', 'R$ 500 mil a 1 milhão'], ['Acima de R$ 1 milhão', 'Acima de R$ 1 milhão']] },
+    { k: 'decisor', diz: ['Quem decide a contratação?'],
+      op: [['Decide sozinho', 'Eu decido'], ['Decide com sócio', 'Eu e um sócio'], ['Outra pessoa decide', 'Outra pessoa']] },
+    { k: 'prazo', diz: ['Quando você quer começar?'],
+      op: [['Até 7 de janeiro', 'Até 7 de janeiro'], ['Ainda em janeiro', 'Ainda em janeiro'], ['Depois de janeiro', 'Depois de janeiro'], ['Só pesquisando', 'Só estou pesquisando']] },
+    { k: 'segmento', diz: ['Qual é o segmento da empresa?'],
+      op: [['Restaurante', 'Restaurante'], ['Saúde', 'Saúde'], ['Varejo', 'Varejo'], ['Construção civil', 'Construção civil'], ['Outro', 'Outro']] },
+    { k: 'empresa', diz: ['Qual é o @ do Instagram ou o site da empresa?'],
+      campo: { placeholder: '@suaempresa', autocapitalize: 'off', maxLength: 100 }, erro: 'Escreva o Instagram ou o site.' },
+    { k: 'whatsapp', diz: function () { return ['Falta pouco, ' + primeiroNome() + '. Qual é o seu WhatsApp?']; },
+      campo: { type: 'tel', inputMode: 'tel', autocomplete: 'tel', placeholder: '(27) 99999-9999' }, valida: telValido, erro: 'Confira o número, com DDD.' },
+    { k: 'email', diz: ['E o seu melhor e-mail?'],
+      campo: { type: 'email', inputMode: 'email', autocomplete: 'email', autocapitalize: 'off', placeholder: 'voce@empresa.com.br', maxLength: 120 },
+      valida: function (v) { return /^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/.test(v); }, erro: 'Confira o e-mail.' }
+  ];
+
+  function el(tag, classe, texto) {
+    var e = document.createElement(tag);
+    if (classe) e.className = classe;
+    if (texto) e.textContent = texto;
+    return e;
+  }
+  // Em grupos de botões, o foco vai para o grupo: não destaca uma resposta como se fosse sugestão.
+  function focar(e) { if (e.tagName !== 'INPUT') e.tabIndex = -1; e.focus({ preventScroll: true }); }
+  function descer() { log.scrollTop = log.scrollHeight; }
+  function balao(texto, classe) { log.appendChild(el('div', 'msg ' + classe, texto)); descer(); }
+  function progresso(f) { $('prog').firstElementChild.style.width = f * 100 + '%'; }
+
+  // Mostra as mensagens uma a uma, com "digitando", e depois chama o próximo passo.
+  function dizer(textos, depois) {
+    pe.textContent = ''; $('voltar').hidden = true;
+    var fila = textos.slice();
+    (function proxima() {
+      if (!fila.length) { depois(); descer(); return; }
+      var d = el('div', 'msg n digita'); d.setAttribute('aria-hidden', 'true'); d.innerHTML = '<i></i><i></i><i></i>';
+      log.appendChild(d); descer();
+      setTimeout(function () { d.remove(); balao(fila.shift(), 'n'); proxima(); }, espera);
+    })();
+  }
+
+  function perguntar() {
+    var q = ROTEIRO[atual];
+    marcas[atual] = log.childNodes.length;
+    progresso(atual / (ROTEIRO.length + 1));
+    dizer(typeof q.diz === 'function' ? q.diz() : q.diz, function () {
+      $('voltar').hidden = atual === 0;
+      if (q.op) {
+        var g = el('div', 'rapidas'); g.setAttribute('role', 'group'); g.setAttribute('aria-label', 'Respostas');
+        q.op.forEach(function (o) {
+          var b = el('button', '', o[1]); b.type = 'button';
+          b.addEventListener('click', function () { responder(o[0], o[1]); });
+          g.appendChild(b);
+        });
+        pe.appendChild(g);
+      } else escrever(q);
+      // Só leva o foco depois da primeira resposta, para a página não rolar sozinha ao abrir.
+      if (comecou) focar(pe.querySelector('.rapidas, input:not(.hp)'));
+    });
+  }
+
+  function escrever(q) {
+    var f = el('form', 'escreve'), i = el('input'), av = el('p', 'aviso');
+    f.noValidate = true; i.type = 'text'; i.name = q.k; i.setAttribute('aria-label', q.campo.placeholder);
+    Object.keys(q.campo).forEach(function (a) { i[a] = q.campo[a]; });
+    if (lead[q.k]) i.value = lead[q.k];
+    if (q.k === 'whatsapp') { mascaraTel(i); i.addEventListener('input', function () { mascaraTel(i); }); }
+    var hp = el('input', 'hp'); hp.name = 'site'; hp.tabIndex = -1; hp.autocomplete = 'off'; hp.setAttribute('aria-hidden', 'true');
+    var b = el('button'); b.type = 'submit'; b.setAttribute('aria-label', 'Enviar');
+    b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>';
+    av.setAttribute('role', 'alert');
+    i.addEventListener('input', function () { av.textContent = ''; });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = i.value.trim();
+      if (!v || (q.valida && !q.valida(v))) { av.textContent = q.erro; i.focus(); return; }
+      if (hp.value) lead.site = hp.value;
+      responder(q.k === 'whatsapp' ? '55' + digitosTel(v) : v, v);
+    });
+    f.appendChild(i); f.appendChild(hp); f.appendChild(b);
+    pe.appendChild(f); pe.appendChild(av);
+  }
+
+  function responder(valor, texto) {
+    if (!comecou) { comecou = true; px('trackCustom', 'FormStart', { content_name: 'Aplicação' }); }
+    lead[ROTEIRO[atual].k] = valor;
+    balao(texto, 'eu');
+    atual++;
+    // Uma vez por etapa, mesmo que a pessoa volte. Vai só o nome da pergunta, nunca a resposta.
+    if (atual > medido) { medido = atual; px('trackCustom', 'FormEtapa', { etapa: atual, pergunta: ROTEIRO[atual - 1].k }); }
+    if (atual < ROTEIRO.length) perguntar(); else concluir();
+  }
+
+  $('voltar').addEventListener('click', function () {
+    if (!atual || enviado) return;
+    atual--;
+    while (log.childNodes.length > marcas[atual]) log.lastChild.remove();
+    perguntar();
+  });
+  document.querySelectorAll('a[href="#aplicacao"]').forEach(function (a) {
+    a.addEventListener('click', function () { px('trackCustom', 'CliqueCTA', { local: a.closest('.hero') ? 'topo' : 'barra-fixa' }); });
+  });
+
+  function enviarCRM() {
+    function cookie(n) { var m = document.cookie.match('(?:^|; )' + n + '=([^;]*)'); return m ? decodeURIComponent(m[1]) : ''; }
+    var id = 'lead-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10);
+    var nomes = lead.nome.toLowerCase().split(/\s+/), fn = nomes[0], ln = nomes.length > 1 ? nomes[nomes.length - 1] : '';
+    if (C.webhookUrl) {
+      fetch(C.webhookUrl, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+        nome: lead.nome, whatsapp: lead.whatsapp, email: lead.email,
+        instagram: lead.empresa.charAt(0) === '@' ? lead.empresa : '', empresa: lead.empresa,
+        segmento: lead.segmento, faturamento: lead.faturamento,
+        motivo: 'Hoje: ' + lead.situacao + ' · Quer mudar: ' + lead.motivo + ' · Anúncios: ' + lead.investimento + ' · Decisão: ' + lead.decisor + ' · Início: ' + lead.prazo + ' · E-mail: ' + lead.email,
+        source: 'lp-aplicacao', page_url: location.href, investimento_anuncios: lead.investimento, prioridade: lead.prazo, utm: tracking,
+        meta: { event_id: id, fbp: cookie('_fbp'), fbc: cookie('_fbc') || (tracking.fbclid ? 'fb.1.' + Date.now() + '.' + tracking.fbclid : ''),
+                user_agent: navigator.userAgent, event_source_url: location.href, fn: fn, ln: ln }
+      }) }).catch(function () {});
+    }
+    if (window.fbq) {
+      var am = { ph: lead.whatsapp, em: lead.email.toLowerCase(), fn: fn, country: 'br' };
+      if (ln) am.ln = ln;
+      fbq('init', C.metaPixelId, am);
+    }
+    px('track', 'Lead', { content_name: 'Aplicação', content_category: lead.segmento }, id);
+  }
+
+  function concluir() {
+    enviado = true;
+    if (lead.site) return;
+    enviarCRM();
+    // Filtro da agenda: quem fica fora entra no CRM e segue pelo WhatsApp, sem ocupar o vendedor.
+    if (lead.faturamento === 'Até R$ 80 mil' || lead.prazo === 'Só pesquisando') {
+      fim(['Obrigado, ' + primeiroNome() + '! Recebemos suas respostas.', 'Nosso time vai ler tudo e te chamar no WhatsApp com o melhor próximo passo.'], 'Acabei de fazer a aplicação.');
+      return;
+    }
+    carregar(['Obrigado, ' + primeiroNome() + '! Agora é só escolher o horário da reunião.', 'Ela é online e dura 45 minutos. Os horários são de Brasília.']);
+  }
+
+  function fim(textos, msg) {
+    dizer(textos, function () {
+      progresso(1);
+      var a = el('a', 'btn', 'Falar no WhatsApp');
+      a.href = 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent('Oi! Sou ' + lead.nome + ', da ' + lead.empresa + '. ' + msg);
+      a.target = '_blank'; a.rel = 'noopener';
+      pe.appendChild(a);
+    });
+  }
+  function semAgenda() {
+    fim(['Os horários não carregaram agora, mas suas respostas já foram enviadas.', 'Chame a gente no WhatsApp para marcar a reunião.'], 'Fiz a aplicação e quero marcar a reunião.');
+  }
+
+  function fmt(iso, o) { o.timeZone = 'America/Sao_Paulo'; return new Intl.DateTimeFormat('pt-BR', o).format(new Date(iso)); }
+
+  function carregar(textos) {
+    progresso(ROTEIRO.length / (ROTEIRO.length + 1));
+    var busca = fetch('/api/horarios').then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (d) { return d.horarios; }).catch(function () { return []; });
+    dizer(textos, function () {
+      busca.then(function (horarios) { if (horarios.length) mostrarHorarios(horarios); else semAgenda(); });
+    });
+  }
+
+  function mostrarHorarios(horarios) {
+    pe.textContent = '';
+    var dias = el('div', 'dias'), horas = el('div', 'horas'), porDia = {};
+    dias.setAttribute('role', 'group'); dias.setAttribute('aria-label', 'Dia');
+    horas.setAttribute('role', 'group'); horas.setAttribute('aria-label', 'Horário');
+    pe.appendChild(dias); pe.appendChild(horas);
+    horarios.forEach(function (h) { var k = fmt(h, { day: '2-digit', month: '2-digit' }); (porDia[k] = porDia[k] || []).push(h); });
+    Object.keys(porDia).forEach(function (k, n) {
+      var b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', 'false');
+      b.appendChild(el('small', '', fmt(porDia[k][0], { weekday: 'short' }).replace('.', '')));
+      b.appendChild(document.createTextNode(k));
+      b.addEventListener('click', function () {
+        [].forEach.call(dias.children, function (x) { x.setAttribute('aria-pressed', x === b); });
+        horas.textContent = '';
+        porDia[k].forEach(function (h) {
+          var t = el('button', '', fmt(h, { hour: '2-digit', minute: '2-digit' })); t.type = 'button';
+          t.addEventListener('click', function () { confirmar(h, horarios); });
+          horas.appendChild(t);
+        });
+      });
+      dias.appendChild(b);
+      if (!n) b.click();
+    });
+    focar(dias);
+    descer();
+  }
+
+  function confirmar(h, horarios) {
+    var quando = fmt(h, { weekday: 'long', day: 'numeric', month: 'long' }) + ', às ' + fmt(h, { hour: '2-digit', minute: '2-digit' });
+    balao(quando.charAt(0).toUpperCase() + quando.slice(1), 'eu');
+    dizer(['Posso confirmar esse horário?'], function () {
+      var g = el('div', 'rapidas'), sim = el('button', '', 'Sim, confirmar'), nao = el('button', '', 'Escolher outro');
+      sim.type = nao.type = 'button';
+      sim.addEventListener('click', function () { balao('Sim, confirmar', 'eu'); agendar(h, quando); });
+      nao.addEventListener('click', function () { balao('Escolher outro', 'eu'); dizer(['Sem problema. Qual fica melhor?'], function () { mostrarHorarios(horarios); }); });
+      g.appendChild(sim); g.appendChild(nao); pe.appendChild(g);
+      focar(g);
+    });
+  }
+
+  function agendar(h, quando) {
+    pe.textContent = 'Confirmando...';
+    fetch('/api/agendar', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ inicio: h, nome: lead.nome, email: lead.email, whatsapp: lead.whatsapp, empresa: lead.empresa, site: lead.site }) })
+      .then(function (r) {
+        if (r.status === 409) { carregar(['Esse horário acabou de ser ocupado. Escolha outro, por favor.']); return; }
+        if (!r.ok) throw 0;
+        px('track', 'Schedule', { content_name: 'Reunião comercial' }, 'agenda-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10));
+        fim(['Reunião marcada para ' + quando + '.', 'O convite vai para ' + lead.email + '. Até lá, ' + primeiroNome() + '!'], 'Marquei a reunião para ' + quando + '.');
+      }).catch(semAgenda);
+  }
+
+  perguntar();
+})();
+
+  // KPIs: contagem animada quando o bloco entra na tela (o HTML já traz o valor final).
+  (function () {
+    document.documentElement.classList.add('js');
+    var nums = document.querySelectorAll('.kpi-num[data-to]');
+    var main = document.querySelector('.kpi-main');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function run(el) {
+      var to = parseFloat(el.dataset.to), pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+      if (reduce) return;
+      var t0 = null, dur = 1600;
+      function frame(t) {
+        if (!t0) t0 = t;
+        var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 4);
+        el.innerHTML = pre + Math.round(to * e) + suf;
+        if (k < 1) requestAnimationFrame(frame);
+      }
+      el.innerHTML = pre + '0' + suf;
+      requestAnimationFrame(frame);
+    }
+    if (!('IntersectionObserver' in window)) { if (main) main.classList.add('in'); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        io.unobserve(en.target);
+        if (en.target === main) main.classList.add('in');
+        else run(en.target);
+      });
+    }, { threshold: .4 });
+    nums.forEach(function (n) { io.observe(n); });
+    if (main) io.observe(main);
+  })();
+</script>
+</body>
+</html>
