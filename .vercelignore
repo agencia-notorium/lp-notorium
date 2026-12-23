@@ -2,3 +2,4 @@ scripts
 README.md
 .env.example
 .claude
+supabase

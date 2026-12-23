@@ -116,4 +116,27 @@ async function agendar(inicio, lead) {
   return r.json();
 }
 
-module.exports = { REGRAS, configurada, horariosPossiveis, semConflito, horariosLivres, agendar };
+// Reuniões marcadas pela página, para o CRM mandar confirmação e lembretes.
+async function reunioesMarcadas(agora = Date.now()) {
+  const q = new URLSearchParams({
+    singleEvents: 'true', orderBy: 'startTime', maxResults: '250',
+    timeMin: new Date(agora).toISOString(), timeMax: new Date(agora + 40 * 86400000).toISOString()
+  });
+  const r = await fetch('https://www.googleapis.com/calendar/v3/calendars/' + encodeURIComponent(calendario()) + '/events?' + q, {
+    headers: { Authorization: 'Bearer ' + await token() }
+  });
+  if (!r.ok) throw new Error('Falha ao ler as reuniões: ' + r.status);
+  return ((await r.json()).items || []).map(resumir).filter(Boolean);
+}
+
+// Devolve null para o que não veio da página, foi cancelado ou recusado pelo convidado.
+function resumir(ev) {
+  const texto = String(ev.description || '').replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '');
+  const campo = (nome) => (texto.match(new RegExp('^' + nome + ': (.*)$', 'm')) || [])[1]?.trim() || '';
+  const inicio = Date.parse(ev.start?.dateTime);
+  if (!texto.startsWith('Aplicação pela landing page') || ev.status === 'cancelled' || !inicio) return null;
+  if ((ev.attendees || []).some((a) => a.email === campo('E-mail') && a.responseStatus === 'declined')) return null;
+  return { id: ev.id, inicio, atualizadaEm: Date.parse(ev.updated) || 0, meet: ev.hangoutLink || '', nome: campo('Nome'), whatsapp: campo('WhatsApp') };
+}
+
+module.exports = { REGRAS, configurada, horariosPossiveis, semConflito, horariosLivres, agendar, reunioesMarcadas, resumir };
