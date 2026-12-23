@@ -20,6 +20,14 @@ Campanha para quem quer trocar de agência. Formulário em conversa, com agendam
 - **Variáveis na Vercel:** as de `.env.example`. O acesso precisa dos escopos `calendar.events` e `calendar.freebusy`.
 - **Prévia local:** `node scripts/dev.js`. Sem as variáveis, usa uma agenda simulada.
 
+## Mensagens automáticas de WhatsApp
+
+A função `lead-mensagens` do CRM (cópia em `supabase/functions/`) envia: aplicação recebida, reunião confirmada, lembrete de 2 h e de 15 min. Ela lê as reuniões em `/api/reunioes`, que só responde a pedidos assinados pelo CRM.
+
+- **Liga/desliga:** tabela `automacao_leads` (`ativo`, `ativado_em`). Com `ativo = false` e `telefone_teste` preenchido, só esse número recebe. Ao ligar, preencha `ativado_em` com a hora atual, para não escrever a quem se cadastrou antes.
+- **Histórico:** `automacao_envios`. A chave única impede mensagem repetida.
+- **Testes:** `node scripts/testar-mensagens.mjs` e `node scripts/testar-reunioes.js`.
+
 ## Pendências
 
 - Confirmar os números de 2026 (+R$ 10 mi, +100 empresas, +3 mi pessoas/mês).
